@@ -6,6 +6,7 @@
 | Версия | Дата | Изменение |
 |---|---|---|
 | 0.1 | 03.12.2026 | Первая редакция |
+| 0.2 | 03.12.2026 | Раунд 1: отложены F14, F16, F17, упрощён F03 |
 
 ## 1 Введение
 Документ описывает, как реализуются требования srs/ClinicIS/srs.md.
@@ -108,7 +109,7 @@
 |---|---|---|---|
 | F01 | Database and data access | 10 | 8 |
 | F02 | Login, roles and access log | 10 | 6 |
-| F03 | Schedule view (day/week) | 10 | 10 |
+| F03 | Schedule view (day/week) | 10 | 7 |
 | F04 | Doctor schedules, rooms, services | 10 | 8 |
 | F05 | Patient search and card | 10 | 8 |
 | F06 | Appointment booking | 10 | 8 |
@@ -119,8 +120,8 @@
 | F11 | Visit history and doctor notes | 20 | 7 |
 | F12 | Saved schedule filters | 30 | 3 |
 | F13 | Appointment ticket printing | 30 | 3 |
-| F14 | Load and no-show report | 40 | 6 |
+| F14 | Load and no-show report | 50 | 6 |
 | F15 | Connection settings | 30 | 3 |
-| F16 | Backup and restore | 30 | 4 |
+| F16 | Backup and restore | 50 | 4 |
 | F17 | Access log viewer | 50 | 4 |
 | F18 | Testing and release | 20 | 10 |
