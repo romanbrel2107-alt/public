@@ -7,6 +7,7 @@
 |---|---|---|
 | 0.1 | 03.12.2026 | Первая редакция |
 | 0.2 | 03.12.2026 | Раунд 1: отложены F14, F16, F17, упрощён F03 |
+| 0.3 | 03.12.2026 | Раунд 2: исключена печать талона, добавлен лист ожидания (DV-012) |
 
 ## 1 Введение
 Документ описывает, как реализуются требования srs/ClinicIS/srs.md.
@@ -94,6 +95,13 @@
 
 ![DV-011](images/dv-011.png)
 
+### DV-012. Лист ожидания
+- Viewpoint: Interaction
+- Требования: REQ-FUNC-017
+- ADR: 0007
+
+![DV-012](images/dv-012.png)
+
 ## 4 Решения
 | ADR | Решение |
 |---|---|
@@ -103,6 +111,7 @@
 | [0004](../adr/0004.md) | Роли БД и отдельная таблица заключений |
 | [0005](../adr/0005.md) | Пароли в виде Argon2id |
 | [0006](../adr/0006.md) | Напоминания в фоновом режиме на АРМ администратора |
+| [0007](../adr/0007.md) | Лист ожидания отдельной таблицей |
 
 ## 5 Приоритеты функций
 | ID | Feature | Priority | Чел.-дни |
@@ -118,10 +127,10 @@
 | F09 | Cancel, reschedule, attendance | 20 | 5 |
 | F10 | E-mail reminders | 20 | 8 |
 | F11 | Visit history and doctor notes | 20 | 7 |
+| F18 | Testing and release | 20 | 10 |
 | F12 | Saved schedule filters | 30 | 3 |
-| F13 | Appointment ticket printing | 30 | 3 |
 | F14 | Load and no-show report | 50 | 6 |
 | F15 | Connection settings | 30 | 3 |
 | F16 | Backup and restore | 50 | 4 |
 | F17 | Access log viewer | 50 | 4 |
-| F18 | Testing and release | 20 | 10 |
+| F19 | Waiting list | 20 | 12 |
