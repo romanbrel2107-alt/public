@@ -131,9 +131,27 @@
 - ADR: 0001 – 0003, 0008
 
 ![DV-016](../uml/images/sequence-booking.png)
-| DV-017 | Классы: подсистема записи на приём | Logical / Class Structure |
-| DV-018 | Компоненты: подсистема записи на приём | Component Structure |
-| DV-019 | Развёртывание: артефакты и манифестация | Deployment / Physical Packaging |
+
+### DV-017. Классы: подсистема записи на приём
+- Viewpoint: Logical / Class Structure
+- Требования: REQ-FUNC-005 – 007, 010
+- ADR: 0001, 0003, 0009
+
+![DV-017](../uml/images/Prilozhenie_A_class.png)
+
+### DV-018. Компоненты: подсистема записи на приём
+- Viewpoint: Component Structure
+- Требования: REQ-FUNC-005 – 007, 010
+- ADR: 0001, 0003, 0009
+
+![DV-018](../uml/images/Prilozhenie_B_component.png)
+
+### DV-019. Развёртывание: артефакты и манифестация
+- Viewpoint: Deployment / Physical Packaging
+- Требования: REQ-FUNC-005 – 007, 010
+- ADR: 0001, 0002, 0009
+
+![DV-019](../uml/images/Prilozhenie_V_deployment.png)
 
 ## 4 Решения
 | ADR | Решение |
@@ -146,6 +164,7 @@
 | [0006](../adr/0006.md) | Напоминания в фоновом режиме на АРМ администратора |
 | [0007](../adr/0007.md) | Лист ожидания отдельной таблицей |
 | [0008](../adr/0008-uml-behavior-models.md) | Модели UML в формате draw.io |
+| [0009](../adr/0009-uml-static-models.md) | Статические модели UML для подсистемы записи на приём |
 
 ## 5 Приоритеты функций
 | ID | Feature | Priority | Чел.-дни |
